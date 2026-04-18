@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+som.db
+uploads/
+frontend/dist/
+frontend/node_modules/
+backend/node_modules/
+.DS_Store
+.vscode/
